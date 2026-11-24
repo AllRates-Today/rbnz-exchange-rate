@@ -32,27 +32,27 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-23 by Reserve Bank of New Zealand — 17 rates. Updated 2026-11-23.</summary>
+<summary>Table as text: published 2026-11-24 by Reserve Bank of New Zealand — 17 rates. Updated 2026-11-24.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| NZD | AUD | reference | 0.82445 |
-| NZD | CAD | reference | 0.78545 |
-| NZD | CNY | reference | 3.6573 |
-| NZD | EUR | reference | 0.4991 |
-| NZD | GBP | reference | 0.41805 |
-| NZD | HKD | reference | 4.29545 |
-| NZD | IDR | reference | 10009.221 |
-| NZD | INR | reference | 50.7866 |
-| NZD | JPY | reference | 87.07445 |
-| NZD | KRW | reference | 735.79965 |
-| NZD | MYR | reference | 2.2531 |
-| NZD | PHP | reference | 35.0309 |
-| NZD | SGD | reference | 0.70675 |
-| NZD | THB | reference | 18.632 |
-| NZD | TWD | reference | 18.07165 |
-| NZD | USD | reference | 0.548 |
-| NZD | VND | reference | 14139.2235 |
+| NZD | AUD | reference | 0.82215 |
+| NZD | CAD | reference | 0.7833 |
+| NZD | CNY | reference | 3.63505 |
+| NZD | EUR | reference | 0.4999 |
+| NZD | GBP | reference | 0.41825 |
+| NZD | HKD | reference | 4.2771 |
+| NZD | IDR | reference | 9924.464 |
+| NZD | INR | reference | 50.6771 |
+| NZD | JPY | reference | 86.69385 |
+| NZD | KRW | reference | 733.4939 |
+| NZD | MYR | reference | 2.2464 |
+| NZD | PHP | reference | 34.797 |
+| NZD | SGD | reference | 0.70425 |
+| NZD | THB | reference | 18.51665 |
+| NZD | TWD | reference | 17.9524 |
+| NZD | USD | reference | 0.54545 |
+| NZD | VND | reference | 14065.79375 |
 
 </details>
 
